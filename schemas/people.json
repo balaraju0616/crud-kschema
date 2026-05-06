@@ -1,0 +1,28 @@
+{
+  "columns": [
+    {
+      "field": "pk",
+      "type": "number",
+      "primary": true,
+      "isConsider": true
+    },
+    {
+      "field": "name",
+      "type": "text",
+      "isInput": true,
+      "required": true,
+      "minLength": 1,
+      "maxLength": 60,
+      "isConsider": true
+    },
+    {
+      "field": "age",
+      "type": "number",
+      "isInput": true,
+      "required": true,
+      "min": 1,
+      "max": 120,
+      "isConsider": true
+    }
+  ]
+}
